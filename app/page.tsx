@@ -4,31 +4,24 @@ export default function Home() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "LodgingBusiness",
+    "@id": "https://www.cabane.cz/#lodging",
     "name": "Cabane Badger Ridge",
-    "description": "Luxusní glamping chata v přírodě u Vysokého Mýta. Pronájem moderní dřevěné chaty pro dovolenou.",
-    "image": "https://cabane.cz/herodesktop.png",
+    "alternateName": "Cabane – glamping chata Vysoké Mýto",
+    "description": "Luxusní glamping chata v přírodě u Vysokého Mýta v Pardubickém kraji. Moderní dřevěná chata k pronájmu.",
+    "url": "https://www.cabane.cz/",
+    "image": "https://www.cabane.cz/og.jpg",
+    "brand": { "@type": "Brand", "name": "Atelier Lavit" },
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Vysoké Mýto",
-      "addressRegion": "Pardubice",
+      "addressRegion": "Pardubický kraj",
       "addressCountry": "CZ"
     },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "addressLocality": "Vysoké Mýto",
-      "addressRegion": "Pardubice"
-    },
-    "url": "https://cabane.cz",
+    "areaServed": "Pardubický kraj",
     "priceRange": "$$",
     "amenityFeature": [
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Glamping"
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Příroda"
-      }
+      { "@type": "LocationFeatureSpecification", "name": "Glamping", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Ubytování v přírodě", "value": true }
     ]
   };
 
@@ -61,7 +54,7 @@ export default function Home() {
             fill
             className="object-cover"
             priority
-            quality={100}
+            quality={85}
             sizes="100vw"
           />
         </div>
@@ -69,12 +62,12 @@ export default function Home() {
         {/* Desktop hero background image */}
         <div className="hero-desktop-container h-full w-full hidden md:block">
           <Image
-            src="/herodesktop.png"
+            src="/herodesktop.jpg"
             alt="Cabane Badger Ridge - Glamping chata Vysoké Mýto, pronájem chaty Pardubice"
             fill
             className="object-cover"
             priority
-            quality={100}
+            quality={85}
             sizes="100vw"
           />
         </div>
