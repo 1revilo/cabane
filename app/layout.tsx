@@ -12,10 +12,16 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const SITE_URL = "https://www.cabane.cz";
+const TITLE = "Glamping chata u Vysokého Mýta | Cabane Badger Ridge";
+const DESCRIPTION =
+  "Cabane Badger Ridge – luxusní glamping chata v přírodě u Vysokého Mýta v Pardubickém kraji. Moderní dřevěná chata k pronájmu pro páry, rodiny i přátele.";
+
 export const metadata: Metadata = {
-  title: "Cabane",
-  description: "Luxusní glamping chata v přírodě u Vysokého Mýta. Pronájem moderní dřevěné chaty pro dovolenou. Ubytování v přírodě Pardubice.",
-  keywords: ["glamping", "Vysoké Mýto", "chata", "ubytování", "dovolená", "pronájem chaty", "chaty", "pronájem chaty Pardubice", "Pardubice", "glamping Pardubice"],
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords: ["glamping", "glamping Vysoké Mýto", "glamping Pardubice", "glamping Pardubický kraj", "chata k pronájmu", "pronájem chaty Pardubice", "ubytování v přírodě", "Vysoké Mýto"],
   authors: [{ name: "Cabane Badger Ridge" }],
   creator: "Atelier Lavit",
   publisher: "Cabane Badger Ridge",
@@ -33,29 +39,28 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "cs_CZ",
-    url: "https://cabane.cz",
-    title: "Cabane Badger Ridge | Glamping chata Vysoké Mýto",
-    description: "Luxusní glamping chata v přírodě u Vysokého Mýta. Pronájem moderní dřevěné chaty pro dovolenou.",
+    url: "/",
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Cabane Badger Ridge",
     images: [
       {
-        url: "https://cabane.cz/herodesktop.png",
+        url: "/og.jpg",
         width: 1200,
         height: 630,
-        alt: "Cabane Badger Ridge - Glamping chata Vysoké Mýto",
+        alt: "Cabane Badger Ridge – glamping chata u Vysokého Mýta",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cabane Badger Ridge | Glamping chata Vysoké Mýto",
-    description: "Luxusní glamping chata v přírodě u Vysokého Mýta. Pronájem moderní dřevěné chaty pro dovolenou.",
-    images: ["https://cabane.cz/herodesktop.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: ["/og.jpg"],
   },
   alternates: {
-    canonical: "https://cabane.cz",
+    canonical: "/",
   },
-  metadataBase: new URL("https://cabane.cz"),
 };
 
 export default function RootLayout({
